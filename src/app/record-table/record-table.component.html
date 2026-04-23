@@ -1,9 +1,16 @@
 <div class="container">
-  <h2>Banking Transactions</h2>
+  
 
   <div class="filter-section">
     <label for="dateFilter">Filter by Date:</label>
-    <input id="dateFilter" type="date" [(ngModel)]="selectedDate">
+    <input
+      id="dateFilter"
+      type="text"
+      [(ngModel)]="selectedDate"
+      placeholder="dd/mm/yyyy"
+      pattern="^\\d{2}/\\d{2}/\\d{4}$"
+      title="Use dd/mm/yyyy format"
+    >
     <button (click)="filterByDate()">Filter</button>
   </div>
 
@@ -14,7 +21,7 @@
         <th>Description</th>
         <th>Type</th>
         <th (click)="sortByAmount()" class="sortable">Amount ($)</th>
-        <th>Balance</th>
+        <th>Available Balance</th>
       </tr>
     </thead>
     <tbody>
@@ -27,4 +34,6 @@
       </tr>
     </tbody>
   </table>
+
+  <p *ngIf="displayedTransactions.length === 0">No transactions found</p>
 </div>

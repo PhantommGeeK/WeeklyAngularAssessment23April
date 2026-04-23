@@ -3,15 +3,9 @@ export interface Transaction {
   date: string;
   description: string;
   type: number;
-  amount: number;
+  amount: number | string;
   balance: string;
 }
 
 export const BANK_TRANSACTIONS: Transaction[] = [
-  { date: "2019-12-03", description: "HACKERBANK INC. DES:CCD+ ID: 33375894749", type: 0, amount: 1985.4, balance: "$12,234.45" },
-  { date: "2019-12-02", description: "AMAZON.COM AMZN.COM/BILL", type: 1, amount: 45.99, balance: "$10,249.05" },
-  { date: "2019-12-03", description: "STARBUCKS STORE 1234", type: 1, amount: 5.75, balance: "$12,228.70" },
-  { date: "2019-12-01", description: "SALARY CREDIT", type: 0, amount: 3000, balance: "$10,295.04" },
-  { date: "2019-11-30", description: "UBER TRIP HELP.UBER.COM", type: 1, amount: 22.5, balance: "$7,295.04" },
-  { date: "2019-12-03", description: "WALMART SUPERCENTER", type: 1, amount: 125.3, balance: "$12,103.40" }
-];
+  { date: "2019-11-29", description: "HACKERBANK1 BP DES: MERCH PMT ID:1358570", type: 0, amount: "$1520.34", balance: "$12,234.45" }, { date: "2019-12-01", description: "THE HACKERUNIVERSITY DES: CCD+ ID:0000232343", type: 0, amount: "$1000.00", balance: "$12,234.45" }, { date: "2019-11-25", description: "HACKERBANK DES:DEBIT O ID: 0000987945787897987987", type: 1, amount: "$2450.45", balance: "$12,234.45" }, { date: "2019-12-03", description: "HACKERBANK INC. DES:CCD+ ID: 33375894749", type: 0, amount: "$1985.40", balance: "$12,234.45" }, { date: "2019-11-29", description: "HACKERBANK DES: DEBIT O ID:00097494729", type: 1, amount: "$564.00", balance: "$12,234.45" }, { date: "2019-11-30", description: "CREDIT CARD PAYMENT ID: 222349083", type: 1, amount: "$1987.00", balance: "$12,234.45" } ];

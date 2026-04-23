@@ -27,7 +27,7 @@ h2 {
 
 .filter-section button {
   padding: 6px 12px;
-  background: #007bff;
+  background: #30ad5d;
   color: white;
   border: none;
   border-radius: 4px;
@@ -35,7 +35,7 @@ h2 {
 }
 
 .filter-section button:hover {
-  background: #0056b3;
+  background: #30ad5d;
 }
 
 .transactions-table {
